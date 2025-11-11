@@ -62,7 +62,7 @@ Exemplo de resposta esperada:
 }
 ```
 
-## 📊 Métricas Avaliadas
+## Métricas Avaliadas
 
 - Acurácia
 - F1-Score (Macro)
